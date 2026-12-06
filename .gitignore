@@ -1,0 +1,32 @@
+# Python virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Raw EEG dataset
+dataset/raw/
+
+# Generated datasets
+dataset/processed/*.csv
+
+# Model files
+models/*.pkl
+models/*.joblib
+models/*.h5
+models/*.keras
+models/*.pt
+models/*.pth
+
+# Temporary files
+*.log

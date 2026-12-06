@@ -1,0 +1,29 @@
+{
+    "Dataset": "iNCog-EEG",
+    "Participants": 40,
+    "Workload_conditions": [
+        "NW",
+        "LW",
+        "MW",
+        "HW"
+    ],
+    "Sampling_frequency": "200 Hz",
+    "Filter": "1-40 Hz FIR bandpass",
+    "Window_duration": "4 seconds",
+    "Window_overlap": "2 seconds",
+    "PSD_method": "Welch",
+    "FFT_size": 512,
+    "Frequency_bands": {
+        "Delta": "1-4 Hz",
+        "Theta": "4-8 Hz",
+        "Alpha": "8-13 Hz",
+        "Beta": "13-30 Hz",
+        "Gamma": "30-40 Hz"
+    },
+    "Feature_types": [
+        "Absolute band power",
+        "Relative band power"
+    ],
+    "Total_features_per_window": 320,
+    "Output_file": "eeg_final_features.csv"
+}
