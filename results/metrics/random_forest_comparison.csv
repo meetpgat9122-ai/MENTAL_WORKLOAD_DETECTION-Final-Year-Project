@@ -1,0 +1,4 @@
+model,features,best_parameters,cv_macro_f1,accuracy,balanced_accuracy,macro_precision,macro_recall,macro_f1,weighted_f1
+RF_absolute,absolute,"{'n_estimators': 200, 'min_samples_leaf': 2, 'max_features': 0.5, 'max_depth': 10, 'class_weight': None}",0.36357463532251655,0.3071705426356589,0.30654403510445966,0.3239864327606899,0.30654403510445966,0.30330952542386724,0.3053061682964416
+RF_relative,relative,"{'n_estimators': 300, 'min_samples_leaf': 2, 'max_features': 'sqrt', 'max_depth': None, 'class_weight': None}",0.35454141070424966,0.32945736434108525,0.32883550366860875,0.3694269711184681,0.32883550366860875,0.33695962352696773,0.3394815549892515
+RF_combined,combined,"{'n_estimators': 500, 'min_samples_leaf': 1, 'max_features': 0.5, 'max_depth': None, 'class_weight': None}",0.3475344803804982,0.3062015503875969,0.3048474168381734,0.323813728741444,0.3048474168381734,0.3038043331098401,0.3067124916938462

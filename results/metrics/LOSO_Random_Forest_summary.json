@@ -1,0 +1,11 @@
+{
+    "model": "Random_Forest",
+    "accuracy": 0.3723220881556267,
+    "balanced_accuracy": 0.3711309223048153,
+    "macro_precision": 0.3726700332274255,
+    "macro_recall": 0.3711309223048153,
+    "macro_f1": 0.3714711770197008,
+    "weighted_f1": 0.37269658417200213,
+    "mean_subject_accuracy": 0.3730827644421517,
+    "std_subject_accuracy": 0.10631695644410365
+}

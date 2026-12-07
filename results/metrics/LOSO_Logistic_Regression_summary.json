@@ -1,0 +1,11 @@
+{
+    "model": "Logistic_Regression",
+    "accuracy": 0.343018960847082,
+    "balanced_accuracy": 0.3418527292172183,
+    "macro_precision": 0.3365554483606065,
+    "macro_recall": 0.3418527292172183,
+    "macro_f1": 0.3387509927921778,
+    "weighted_f1": 0.33980852337149897,
+    "mean_subject_accuracy": 0.34392182407572125,
+    "std_subject_accuracy": 0.10435267406583829
+}
