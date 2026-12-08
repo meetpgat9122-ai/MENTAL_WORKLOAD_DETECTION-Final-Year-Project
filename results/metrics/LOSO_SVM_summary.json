@@ -1,0 +1,11 @@
+{
+    "model": "SVM",
+    "accuracy": 0.34892883526225066,
+    "balanced_accuracy": 0.3478427876366517,
+    "macro_precision": 0.3501514415118125,
+    "macro_recall": 0.3478427876366517,
+    "macro_f1": 0.34614118181755565,
+    "weighted_f1": 0.347242570590878,
+    "mean_subject_accuracy": 0.34915547391843255,
+    "std_subject_accuracy": 0.11411145509376629
+}

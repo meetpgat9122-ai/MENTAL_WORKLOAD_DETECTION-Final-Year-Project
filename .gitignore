@@ -4,6 +4,9 @@ venv/
 __pycache__/
 *.py[cod]
 
+# Processed EEG datasets
+dataset/processed/
+
 # Jupyter
 .ipynb_checkpoints/
 
@@ -28,5 +31,11 @@ models/*.keras
 models/*.pt
 models/*.pth
 
+
+
 # Temporary files
 *.log
+
+# Other generated files
+*.pyc
+*.egg-info/
